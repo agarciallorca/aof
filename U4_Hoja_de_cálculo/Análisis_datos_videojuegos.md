@@ -1,13 +1,13 @@
-# Práctica de Hoja de Cálculo: Análisis de Ventas Históricas de Videojuegos
+# Análisis de Ventas Históricas de Videojuegos
 
-**Archivo de trabajo:** `ventas_historicas_videojuegos.xlsx`  
+**Archivo de trabajo:** `ventas_historicas_videojuegos.csv`  
 **Contenidos:** Autofiltros, filtros compuestos, ordenación simple y multinivel, y tablas dinámicas.
 
 ---
 
 ## Diccionario de datos (Columnas del archivo)
 
-Antes de empezar, revisa el significado de cada campo de la tabla:
+Cada campo de la tabla indica la siguiente información sobre las ventas históricas de videojuegos:
 
 * **`Rank`**: Posición en el ranking global según ventas totales.
 * **`Title`**: Nombre del videojuego.
@@ -26,7 +26,7 @@ Antes de empezar, revisa el significado de cada campo de la tabla:
 
 ## Bloque 1: Autofiltros y Filtros Compuestos
 
-### Ejercicio 1.1 — Ejemplo guiado (En clase)
+### Ejercicio 1.1 — Ejemplo guiado
 > **Enunciado:** Filtra los juegos de la plataforma `Switch`, cuyo género sea `Racing` y que hayan vendido más de `10` millones de copias globales (`Global_Sales_M > 10`). ¿Qué título cumple estas tres condiciones?
 
 * **Pasos para resolverlo:**
@@ -38,25 +38,17 @@ Antes de empezar, revisa el significado de cada campo de la tabla:
 
 ---
 
-### Ejercicio 1.2 — Práctica autónoma
+### Ejercicio 1.2
 > **Enunciado:** Muestra únicamente los videojuegos de la `8ª Generación` (`Console_Gen`), cuyo formato sea `Sobremesa` (`Platform_Type`) y que tengan una nota de crítica igual o superior a `90` (`Critic_Score >= 90`).
 > * ¿Cuántos videojuegos cumplen las tres condiciones?
 > * ¿Cuál es el juego más antiguo de esa lista filtrada?
 
-* **Tu respuesta:**
-  * Número de videojuegos: _______________________________________
-  * Videojuego más antiguo (Título y año): _______________________
-
 ---
 
-### Ejercicio 1.3 — Práctica autónoma
+### Ejercicio 1.3
 > **Enunciado:** Borra los filtros anteriores. Ahora filtra los títulos editados por `Nintendo` (`Publisher`) que pertenezcan a la categoría `Blockbuster (>=20M)` (`Sales_Tier`) y cuyas ventas en Japón (`JP_Sales_M`) sean superiores a `5` millones de copias.
 > * ¿Cuántos títulos aparecen?
 > * ¿Cuál de ellos tiene la puntuación de crítica (`Critic_Score`) más baja?
-
-* **Tu respuesta:**
-  * Número de títulos: __________________________________________
-  * Título con menor nota de crítica: ___________________________
 
 ---
 
@@ -64,7 +56,7 @@ Antes de empezar, revisa el significado de cada campo de la tabla:
 
 *Nota: Antes de realizar cada ejercicio de este bloque, asegúrate de tener **desactivados todos los filtros** para trabajar sobre los 500 registros completos.*
 
-### Ejercicio 2.1 — Ejemplo guiado (En clase)
+### Ejercicio 2.1 — Ejemplo guiado
 > **Enunciado:** Ordena toda la tabla utilizando dos criterios simultáneos: primero por `Platform_Type` (alfabéticamente de la A a la Z) y, en segundo lugar, por `Global_Sales_M` (de mayor a menor). Indica el videojuego número 1 de cada tipo de plataforma.
 
 * **Pasos para resolverlo:**
@@ -80,7 +72,7 @@ Antes de empezar, revisa el significado de cada campo de la tabla:
 
 ---
 
-### Ejercicio 2.2 — Práctica autónoma
+### Ejercicio 2.2
 > **Enunciado:** Realiza una ordenación multinivel aplicando estos tres criterios en orden:
 > 1. `Decade` (de la A a la Z, para ver las décadas en orden cronológico).
 > 2. `Genre` (de la A a la Z).
@@ -88,20 +80,11 @@ Antes de empezar, revisa el significado de cada campo de la tabla:
 >
 > * Observando la década de los `1990s` y el género `Role-Playing`, ¿qué juego ocupa la primera posición y qué nota obtuvo?
 
-* **Tu respuesta:**
-  * Título y plataforma: ________________________________________
-  * Nota de crítica (`Critic_Score`): ___________________________
-
 ---
 
-### Ejercicio 2.3 — Práctica autónoma (Filtro + Ordenación)
+### Ejercicio 2.3
 > **Enunciado:** Filtra los juegos que hayan alcanzado al menos `10` millones de ventas globales (`Global_Sales_M >= 10`) y ordénalos de mayor a menor según su cuota de mercado europea (`EU_Share_Pct`).
 > * Indica los **3 primeros títulos** del ranking resultante junto con su porcentaje de ventas en Europa.
-
-* **Tu respuesta:**
-  1. ______________________________________ (`EU_Share_Pct`: ____ %)
-  2. ______________________________________ (`EU_Share_Pct`: ____ %)
-  3. ______________________________________ (`EU_Share_Pct`: ____ %)
 
 ---
 
@@ -109,7 +92,7 @@ Antes de empezar, revisa el significado de cada campo de la tabla:
 
 *Nota: Asegúrate de quitar cualquier filtro activo en la hoja original antes de insertar una nueva Tabla Dinámica (**Insertar > Tabla dinámica**).*
 
-### Ejercicio 3.1 — Ejemplo guiado (En clase)
+### Ejercicio 3.1 — Ejemplo guiado
 > **Enunciado:** Crea una tabla dinámica que muestre el total de ventas globales por formato de consola y década. ¿En qué década se alcanzó el mayor volumen total de ventas y qué formato lideró esa década?
 
 * **Pasos para resolverlo:**
@@ -121,7 +104,7 @@ Antes de empezar, revisa el significado de cada campo de la tabla:
 
 ---
 
-### Ejercicio 3.2 — Práctica autónoma (Múltiples métricas en Valores)
+### Ejercicio 3.2
 > **Enunciado:** Crea una nueva tabla dinámica para analizar el rendimiento de las compañías editoras (`Publisher`):
 > * Coloca `Publisher` en **Filas**.
 > * Añade **tres métricas** en **Valores**:
@@ -130,17 +113,10 @@ Antes de empezar, revisa el significado de cada campo de la tabla:
 >   3. **Promedio** de `Critic_Score` (nota media, con 2 decimales).
 > * Ordena la tabla dinámica de mayor a menor según la **Suma de Global_Sales_M**.
 >
-> * Completa la tabla con los **3 editores líderes** en ventas:
-
-| Posición | Editor (`Publisher`) | N.º de juegos | Ventas globales (M) | Nota media crítica |
-| :---: | :--- | :---: | :---: | :---: |
-| **1.º** | | | | |
-| **2.º** | | | | |
-| **3.º** | | | | |
-
+> * ¿Quiénes son los 3 editores líderes? ¿Quién lidera en ventas? ¿Y en número de juegos? ¿Y en nota media?
 ---
 
-### Ejercicio 3.3 — Práctica autónoma (Agrupación jerárquica y filtros de informe)
+### Ejercicio 3.3
 > **Enunciado:** Crea una tabla dinámica que permita analizar qué géneros venden más en cada generación de consolas:
 > * Coloca `Console_Gen` y debajo `Genre` en **Filas** (jerarquía de dos niveles).
 > * Coloca `Sales_Tier` en **Columnas**.
@@ -150,7 +126,3 @@ Antes de empezar, revisa el significado de cada campo de la tabla:
 > * Responde a las siguientes preguntas:
 >   * ¿Cuántos juegos de sobremesa de la `8ª Generación` alcanzaron la categoría `Blockbuster (>=20M)`?
 >   * Dentro de la `7ª Generación` (en sobremesa), ¿cuál es el género con mayor número total de títulos en el listado?
-
-* **Tu respuesta:**
-  * Blockbusters en 8ª Generación (Sobremesa): ___________________
-  * Género con más títulos en 7ª Generación (Sobremesa): _________
