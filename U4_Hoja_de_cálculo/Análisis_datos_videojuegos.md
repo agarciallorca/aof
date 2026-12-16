@@ -3,7 +3,7 @@
 **Archivo de trabajo:** `ventas_historicas_videojuegos.csv`  
 **Contenidos:** Autofiltros, filtros compuestos, ordenación simple y multinivel, y tablas dinámicas.
 
-**Nota:** Datos simulados con base real en los primeros 65 registros
+**Nota:** Datos simulados con base real
 
 ---
 
