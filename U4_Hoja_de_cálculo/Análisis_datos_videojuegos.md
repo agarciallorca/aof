@@ -111,7 +111,6 @@ Cada campo de la tabla indica la siguiente información sobre las ventas histór
 >   1. **Cuenta** de `Title` (cantidad de juegos en el catálogo).
 >   2. **Suma** de `Global_Sales_M` (ventas totales).
 >   3. **Promedio** de `Critic_Score` (nota media, con 2 decimales).
-> * Ordena la tabla dinámica de mayor a menor según la **Suma de Global_Sales_M**.
 >
 > * ¿Quiénes son los 3 editores líderes? ¿Quién lidera en ventas? ¿Y en número de juegos? ¿Y en nota media?
 ---
